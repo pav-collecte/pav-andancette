@@ -1,7 +1,7 @@
 {
  "commune": "Andancette",
  "departement": "26",
- "maj": "2026-11-27T21:16:15Z",
+ "maj": "2026-11-29T16:01:12Z",
  "source": "classeur des relevés de Andancette",
  "referentiel": [
   {
@@ -1150,6 +1150,66 @@
    "personneVisible": false,
    "plaqueLisible": false,
    "agent": ""
+  },
+  {
+   "uuid": "751408c5-1bc4-4418-94de-c7bb445d7cc4",
+   "ts": "2026-11-29T15:55:22.760Z",
+   "site": "AND-02",
+   "flux": "emballages",
+   "photo": "1fb-hxMPl6XruC4JtsKaVhW5VrVwS5MK5",
+   "inaccessible": false,
+   "vues": 1,
+   "dessus": 0,
+   "bloquees": 1,
+   "pleines": 1,
+   "depotSol": false,
+   "sacs": 0,
+   "cause": "",
+   "confiance": 0.8,
+   "texte": "Gros plan sur une colonne emballages (panneau jaune) : l'ouverture de droite montre des emballages plastiques qui affleurent derrière l'ouverture, celle de gauche en montre aussi en bas ; pas de dépôt au sol visible ni de déchet posé dessus. [agent : plein]",
+   "personneVisible": false,
+   "plaqueLisible": false,
+   "agent": "plein"
+  },
+  {
+   "uuid": "751408c5-1bc4-4418-94de-c7bb445d7cc4",
+   "ts": "2026-11-29T15:55:22.760Z",
+   "site": "AND-02",
+   "flux": "emballages",
+   "photo": "1eA_XtoN01wHPwP_JDN2mGFOtW41rxTHH",
+   "inaccessible": false,
+   "vues": 1,
+   "dessus": 0,
+   "bloquees": 1,
+   "pleines": 1,
+   "depotSol": false,
+   "sacs": 0,
+   "cause": "",
+   "confiance": 0.7,
+   "texte": "Gros plan sur la colonne emballages jaune : par l'ouverture supérieure droite, des emballages plastiques affleurent jusqu'au bord, alors que l'ouverture gauche et l'ouverture basse ne montrent que quelques déchets au fond ; aucun dépôt au sol visible dans le cadre. [agent : plein]",
+   "personneVisible": false,
+   "plaqueLisible": false,
+   "agent": "plein"
+  },
+  {
+   "uuid": "a25399a3-ad76-4f1e-83eb-289259c52ec4",
+   "ts": "2026-11-29T15:55:39.186Z",
+   "site": "AND-02",
+   "flux": "papier",
+   "photo": "1ngdMxgt5nmUUJLmt7xM_1Tg7S_4KTELh",
+   "inaccessible": false,
+   "vues": 1,
+   "dessus": 0,
+   "bloquees": 0,
+   "pleines": 0,
+   "depotSol": true,
+   "sacs": 2,
+   "cause": "indetermine",
+   "confiance": 0.6,
+   "texte": "Colonne à papier bleue vue de près, ouverture rectangulaire sombre sans déchet visible, rien posé dessus; au pied une caisse en carton contenant un autre carton et une assiette/plat blanc. [agent : sale]",
+   "personneVisible": false,
+   "plaqueLisible": false,
+   "agent": "sale"
   }
  ]
 }
